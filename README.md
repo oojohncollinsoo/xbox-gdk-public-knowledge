@@ -16,6 +16,8 @@ Independent, community-maintained research index for publicly documented Xbox GD
 - New findings include BC7 Split, byte-exact texture consumption, independent queue ordering, descriptor retirement and trusted compressed-payload integrity admission.
 - Rounds 6–10 added 312 approved groups: immutable admission, bounded generation retention, multi-consumer lifetime, packed placed heaps and selective reuse under fragmentation.
 - Rounds 11–14 added 480 approved groups/checks: texture shapes, cubemap publication, progressive mip/slice views and BC7 streaming.
+- Supplementary PC allocation/lifetime evidence: 768/768 final GPU readback checks, 2,304/2,304 CPU ownership comparisons and 8,960/8,960 adaptive membership checks; not added to the 5,577 DirectStorage/GACL ledger.
+- [PC resource allocation and lifetime supplement](research/pc-resource-allocation-lifetime-supplement.md)
 - [PC DirectStorage/GACL rounds 11–14](research/pc-directstorage-gacl-rounds-11-14.md)
 - [Win32 write-watch validation and warm-cache counterexample](research/win32-write-watch-reservation-validation.md) (separate CPU evidence; not included in the GPU/storage ledger).
 - [PC DirectStorage/GACL rounds 6–10](research/pc-directstorage-gacl-rounds-6-10.md)
