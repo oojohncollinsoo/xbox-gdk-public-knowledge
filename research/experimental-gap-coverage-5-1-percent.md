@@ -1,0 +1,57 @@
+# The remaining 5.10%: experimental validation track
+
+Snapshot: 2026-12-01, through completed PC validation round 5.
+
+This track specifically addresses the 18 outstanding references in the frozen 353-entry documentary inventory. It is an independent research program, not an official Xbox GDK release or substitute for restricted documentation.
+
+## Separate denominators
+
+| Metric | Result | Interpretation |
+|---|---:|---|
+| Exact public articles reviewed | 335/353 (94.90%) | Original documentary coverage |
+| Outstanding exact articles | 18/353 (5.10%) | Separate experimental research scope |
+| Outstanding references classified using public corroboration | 18/18 (100%) | Identified scope and public analogues, not complete contract validation |
+| Gap references with related PC hardware experiments | 2/18 (11.11%) | Partial experimental coverage; not complete equivalence |
+| Remaining gap references without recorded targeted hardware validation | 16/18 (88.89%) | Pending |
+| Exact Xbox gap contracts fully validated | 0/18 (0%) | Native ABI and behavior remain unverified |
+
+The two partially tested references account for 0.57 percentage points of the original 353-entry inventory, but **must not be added** to the official 94.90% numerator. No probability of correctness or complete equivalence score is assigned.
+
+## Experimental execution ledger
+
+| Reference | Experiment | Result |
+|---|---|---|
+| DSTORAGE_REQUEST_OPTIONS | Public PC DirectStorage source/destination, codec selection, size, status, ordering, invalid combinations and recovery | PARTIAL_PASS — PC behavior only |
+| DSTORAGE_SWIZZLE_MODE | Synthetic reversible GPU conditioning followed by official public PC GACL transform and inverse, BC texture and shader comparisons | PARTIAL_PASS — public PC analogue only |
+| XLaunchNewGame | Public lifecycle corroboration | TEST_PENDING |
+| XGameUiShowAchievementsAsync | Public UI corroboration | TEST_PENDING |
+| XGameUiShowErrorDialogAsync | Public UI corroboration | TEST_PENDING |
+| XGameUiShowMessageDialogAsync | Public UI/result corroboration | TEST_PENDING |
+| XGameUiShowPlayerPickerAsync | Public selection/result corroboration | TEST_PENDING |
+| XGameUiShowPlayerProfileCardAsync | Public UI corroboration | TEST_PENDING |
+| XGameUIShowSendGameInviteAsync | Public invite UI corroboration | TEST_PENDING |
+| XGameUiShowTextEntryAsync | Public text-entry/result corroboration | TEST_PENDING |
+| XPackageIsPackagedProcess | Public package identity corroboration | TEST_PENDING |
+| XSystemGetAppSpecificDeviceId | Public identity scope corroboration | TEST_PENDING |
+| XSystemGetConsoleId | Public identity scope corroboration | TEST_PENDING |
+| XSystemGetXboxLiveSandboxId | Public environment identity corroboration | TEST_PENDING |
+| XUserAddOptions | Public user-selection corroboration | TEST_PENDING |
+| XUserAddAsync | Public async user/result corroboration | TEST_PENDING |
+| XUserFindControllerForUserWithUiAsync | Public device selection corroboration | TEST_PENDING |
+| XUserFindControllerForUserWithUiResult | Public device result corroboration | TEST_PENDING |
+
+## Hardware execution and progression
+
+Initial independent validation used NVIDIA RTX 5060 (recorded driver 32.0.16.1742) and D3D12 WARP software reference. Eight fresh certified runs completed with native exit code zero, totaling 72 assertion groups: 32 regression groups and 40 new synthetic GPU permutation cases (20 per adapter). Independent intermediate and final readback comparisons covered 805,248 bytes. These synthetic permutations were not an implementation of Xbox-specific swizzle modes.
+
+Subsequent public PC DirectStorage/GACL experiments expanded the research to 4,785 cumulative approved checks, including those 72 initial checks. The experimental program covered real public GACL encoding and PC runtime decoding, BC formats and texture consumption, queue independence, descriptor generations and integrity admission. One unexpected initial failure-path result and 60 separate diagnostic observations remain recorded. Counts include repeated cases and are not counts of unique Xbox APIs.
+
+Initial fixture source SHA-256: CE9D461DE09D788DC3DA9E7891A27042213BD80DF3650FF9118E5AE332D54CE2. Synthetic permutation log SHA-256: WARP 4E7782DB133F0930EAAAFD0B7A6BAB27519BA8FB100B0B309FAA2D9BDFF2E1B3; RTX 660814EE1BFF2063595F321FFBAE6DB7FF2AFAA8AC678D5136D26F0030DF0EBE. These hashes identify local evidence; raw logs and binaries are not distributed in this update.
+
+See [the full PC experimental report](pc-directstorage-gacl-validation-20261201.md) for round counts, integrity failures, timings and limitations, and [the documentary corroboration register](documentary-corroboration-20261201.md) for public sources.
+
+## Advancement rule
+
+Use public sources and isolated authorized PC fixtures; record independently observable expectations, actual results, failures, version, hashes and residual unknowns. Only mark a reference experimentally addressed when a targeted related test is recorded. Keep partial PC evidence separate from exact Xbox contract validation. Never count an analogy, an assumed enum mapping or a successful PC run as certification of a proprietary console algorithm. No native Xbox tests or actual title performance improvements are claimed.
+
+The next experimental coverage milestone is targeted evidence for the remaining 16 references where publicly documented PC contracts allow meaningful independent testing. Exact console-only contracts require appropriate authorized access and validation. The frozen documentary ledger remains unchanged.
