@@ -9,6 +9,14 @@ Independent, community-maintained research index for publicly documented Xbox GD
 - 11 public repository trees inventoried (33,538 blob entries); 372 selected sources recorded in the baseline manifest. Counts do not imply exhaustive source review.
 - Xbox-native runtime validation: NOT TESTED. Global knowledge/functional compatibility scores: UNSCORED. PC tests are independent reference fixtures, not Xbox equivalence or game compatibility proof.
 
+## Research update — 2026-12-01
+
+- All 18 outstanding references have supplemental public corroboration classifications; no exact article or native Xbox promotion.
+- 4,785 approved PC experimental checks in the cumulative DirectStorage/GACL research ledger, with one unexpected initial negative-path result and 60 diagnostic observations tracked separately.
+- New findings include BC7 Split, byte-exact texture consumption, independent queue ordering, descriptor retirement and trusted compressed-payload integrity admission.
+- [PC DirectStorage/GACL validation report](research/pc-directstorage-gacl-validation-20261201.md)
+- [Documentary corroboration and hardware validation policy](research/documentary-corroboration-20261201.md)
+
 ## Files
 
 - `system-reference.csv`: reference identifiers, public URLs, acquisition/review state, source hashes and research summaries for acquired public articles only.
