@@ -1,6 +1,6 @@
 # The remaining 5.10%: experimental validation track
 
-Snapshot: 2026-12-01, through completed PC validation round 5.
+Snapshot: 2026-12-01, through completed PC validation round 10.
 
 This track specifically addresses the 18 outstanding references in the frozen 353-entry documentary inventory. It is an independent research program, not an official Xbox GDK release or substitute for restricted documentation.
 
@@ -44,9 +44,11 @@ The two partially tested references account for 0.57 percentage points of the or
 
 Initial independent validation used NVIDIA RTX 5060 (recorded driver 32.0.16.1742) and D3D12 WARP software reference. Eight fresh certified runs completed with native exit code zero, totaling 72 assertion groups: 32 regression groups and 40 new synthetic GPU permutation cases (20 per adapter). Independent intermediate and final readback comparisons covered 805,248 bytes. These synthetic permutations were not an implementation of Xbox-specific swizzle modes.
 
-Subsequent public PC DirectStorage/GACL experiments expanded the research to 4,785 cumulative approved checks, including those 72 initial checks. The experimental program covered real public GACL encoding and PC runtime decoding, BC formats and texture consumption, queue independence, descriptor generations and integrity admission. One unexpected initial failure-path result and 60 separate diagnostic observations remain recorded. Counts include repeated cases and are not counts of unique Xbox APIs.
+Subsequent public PC DirectStorage/GACL experiments expanded the research to 5,097 cumulative approved checks, including those 72 initial checks. The experimental program covered real public GACL encoding and PC runtime decoding, BC formats and texture consumption, queue independence, descriptor generations and integrity admission. One unexpected initial failure-path result and 60 separate diagnostic observations remain recorded. Counts include repeated cases and are not counts of unique Xbox APIs.
 
 Initial fixture source SHA-256: CE9D461DE09D788DC3DA9E7891A27042213BD80DF3650FF9118E5AE332D54CE2. Synthetic permutation log SHA-256: WARP 4E7782DB133F0930EAAAFD0B7A6BAB27519BA8FB100B0B309FAA2D9BDFF2E1B3; RTX 660814EE1BFF2063595F321FFBAE6DB7FF2AFAA8AC678D5136D26F0030DF0EBE. These hashes identify local evidence; raw logs and binaries are not distributed in this update.
+
+Rounds 6–10 added 312 approved groups, covering immutable generation admission, bounded retention, independent consumer fences, packed placed allocation and dynamic heap reuse. See [rounds 6–10](pc-directstorage-gacl-rounds-6-10.md). The same two gap references remain partially supported; these are deeper PC experiments rather than additional exact Xbox contract closures.
 
 See [the full PC experimental report](pc-directstorage-gacl-validation-20261201.md) for round counts, integrity failures, timings and limitations, and [the documentary corroboration register](documentary-corroboration-20261201.md) for public sources.
 
