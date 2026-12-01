@@ -17,6 +17,20 @@ Independent, community-maintained research index for publicly documented Xbox GD
 - [PC DirectStorage/GACL validation report](research/pc-directstorage-gacl-validation-20261201.md)
 - [Documentary corroboration and hardware validation policy](research/documentary-corroboration-20261201.md)
 
+## Experimental track — remaining 5.10%
+
+| Metric | Coverage |
+|---|---:|
+| Outstanding documentary references | 18/353 (5.10%) |
+| Public corroboration classification | 18/18 (100%) |
+| Related PC hardware validation (partial) | 2/18 (11.11%) |
+| Exact Xbox gap contracts fully validated | 0/18 (0%) |
+| Cumulative approved experimental checks | 4,785 |
+
+The two partially tested references are `DSTORAGE_REQUEST_OPTIONS` and `DSTORAGE_SWIZZLE_MODE`. The remaining 16 await targeted hardware validation. These tests do not increase the official documentary score of 94.90% or certify proprietary Xbox semantics.
+
+[Experimental execution ledger for the remaining 5.10%](research/experimental-gap-coverage-5-1-percent.md)
+
 ## Files
 
 - `system-reference.csv`: reference identifiers, public URLs, acquisition/review state, source hashes and research summaries for acquired public articles only.
