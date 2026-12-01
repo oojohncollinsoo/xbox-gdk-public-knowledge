@@ -1,0 +1,83 @@
+{
+  "GDK": {
+    "blobs": 11,
+    "sha": "8da27a405c743408462c4208796e03e743540208",
+    "truncated": false,
+    "selected": 0,
+    "downloaded": 0
+  },
+  "Xbox-GDK-Samples": {
+    "blobs": 7308,
+    "sha": "b1e77b6ac10f95b07296025fda171ca2ddc42dbe",
+    "truncated": false,
+    "selected": 128,
+    "downloaded": 128
+  },
+  "DirectX-Specs": {
+    "blobs": 257,
+    "sha": "8445aff51430e1ee95c7fa33943275088bf49f64",
+    "truncated": false,
+    "selected": 0,
+    "downloaded": 0
+  },
+  "DirectX-Graphics-Samples": {
+    "blobs": 3125,
+    "sha": "68a2b1e97f71642924e74c7757ca21756ad221b5",
+    "truncated": false,
+    "selected": 0,
+    "downloaded": 0
+  },
+  "DirectStorage": {
+    "blobs": 654,
+    "sha": "9352da00f98764ac9f2768e424dacc2cac7cd66d",
+    "truncated": false,
+    "selected": 0,
+    "downloaded": 0
+  },
+  "XBOX-GDK-dotnet": {
+    "blobs": 1668,
+    "sha": "f8c3438aa366fbbb662d8a5e724021a9d0b65f5d",
+    "truncated": false,
+    "selected": 169,
+    "downloaded": 169
+  },
+  "libHttpClient": {
+    "blobs": 647,
+    "sha": "325326e831e49c3d4f2637a0f7efaa90d3c45667",
+    "truncated": false,
+    "selected": 27,
+    "downloaded": 27
+  },
+  "xbox-live-api": {
+    "blobs": 1058,
+    "sha": "9ba5490016e3d4665c995d5fa0a90af91b9f9c3e",
+    "truncated": false,
+    "selected": 34,
+    "downloaded": 34
+  },
+  "DirectXShaderCompiler": {
+    "blobs": 18511,
+    "sha": "88571203d95442b1014101a00c0a2e9e5975cca8",
+    "truncated": false,
+    "selected": 2,
+    "downloaded": 2
+  },
+  "DirectXTex": {
+    "blobs": 217,
+    "sha": "a8e5dbf42909aeeb9fcf9c2ae399ae3c06737379",
+    "truncated": false,
+    "selected": 2,
+    "downloaded": 2
+  },
+  "DirectX-Headers": {
+    "blobs": 82,
+    "sha": "61c7718954ec73dbdd43c723240fe1a0452a3724",
+    "truncated": false,
+    "selected": 2,
+    "downloaded": 2
+  },
+  "MicrosoftLearn": {
+    "selected": 8,
+    "downloaded": 8
+  }
+}
