@@ -59,3 +59,7 @@ See [the full PC experimental report](pc-directstorage-gacl-validation-20261201.
 Use public sources and isolated authorized PC fixtures; record independently observable expectations, actual results, failures, version, hashes and residual unknowns. Only mark a reference experimentally addressed when a targeted related test is recorded. Keep partial PC evidence separate from exact Xbox contract validation. Never count an analogy, an assumed enum mapping or a successful PC run as certification of a proprietary console algorithm. No native Xbox tests or actual title performance improvements are claimed.
 
 The next experimental coverage milestone is targeted evidence for the remaining 16 references where publicly documented PC contracts allow meaningful independent testing. Exact console-only contracts require appropriate authorized access and validation. The frozen documentary ledger remains unchanged.
+
+## Supplementary evidence update — 2026-12-02
+
+[Compute, transfer and ownership validation](pc-compute-transfer-ownership-20261202.md) records additional PC GPU/CPU fixtures, including successful tests and counterexamples. They are tracked separately from the 5,577 DirectStorage/GACL groups. No additional exact gap reference is closed: 18/18 publicly classified, 2/18 partially supported by related PC hardware tests, 0/18 exact Xbox-native validations. The documentary ledger remains 335/353 (94.90%).
