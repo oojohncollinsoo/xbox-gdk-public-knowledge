@@ -9,7 +9,7 @@ Independent, community-maintained research index for publicly documented Xbox GD
 - 11 public repository trees inventoried (33,538 blob entries); 372 selected sources recorded in the baseline manifest. Counts do not imply exhaustive source review.
 - Xbox-native runtime validation: NOT TESTED. Global knowledge/functional compatibility scores: UNSCORED. PC tests are independent reference fixtures, not Xbox equivalence or game compatibility proof.
 
-## Research update — 2026-12-01
+## Research update — 2026-12-02
 
 - All 18 outstanding references have supplemental public corroboration classifications; no exact article or native Xbox promotion.
 - 5,577 approved PC experimental checks in the cumulative DirectStorage/GACL research ledger, with one unexpected initial negative-path result and 60 diagnostic observations tracked separately.
@@ -17,6 +17,8 @@ Independent, community-maintained research index for publicly documented Xbox GD
 - Rounds 6–10 added 312 approved groups: immutable admission, bounded generation retention, multi-consumer lifetime, packed placed heaps and selective reuse under fragmentation.
 - Rounds 11–14 added 480 approved groups/checks: texture shapes, cubemap publication, progressive mip/slice views and BC7 streaming.
 - Supplementary PC allocation/lifetime evidence: 768/768 final GPU readback checks, 2,304/2,304 CPU ownership comparisons and 8,960/8,960 adaptive membership checks; not added to the 5,577 DirectStorage/GACL ledger.
+- New supplementary native PC evidence: dynamic UAV compute slots, descriptor-change counterexamples, parallel state recording, differential upload and packed scratch provisioning. CPU and Windows ownership/fault models remain separate from the 5,577 DirectStorage/GACL groups.
+- [PC compute, transfer and ownership validation — 2026-12-02](research/pc-compute-transfer-ownership-20261202.md)
 - [PC resource allocation and lifetime supplement](research/pc-resource-allocation-lifetime-supplement.md)
 - [PC DirectStorage/GACL rounds 11–14](research/pc-directstorage-gacl-rounds-11-14.md)
 - [Win32 write-watch validation and warm-cache counterexample](research/win32-write-watch-reservation-validation.md) (separate CPU evidence; not included in the GPU/storage ledger).
